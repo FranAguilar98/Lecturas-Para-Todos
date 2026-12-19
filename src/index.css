@@ -1,0 +1,12 @@
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background-color: #fff5f7;
+  color: #4a2c35;
+}

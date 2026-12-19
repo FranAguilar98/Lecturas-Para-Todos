@@ -1,0 +1,20 @@
+@import "tailwindcss" prefix(tw);
+
+@theme {
+  /* Paleta Rosa Pastel */
+  --color-rosa-suave: #fff5f7;
+  --color-rosa-claro: #ffeef2;
+  --color-rosa-pastel: #ffd6e0;
+  --color-rosa-medio: #f8a5c2;
+  --color-rosa-intenso: #e6678c;
+  --color-rosa-oscuro: #c44569;
+  --color-rosa-profundo: #59253a;
+  --color-tinta: #4a2c35;
+
+  /* Colores de la marca */
+  --color-fondo: #c44569;         /* títulos, acentos */
+  --color-fondo-oscuro: #59253a;  /* navbar y footer */
+  --color-fondo-claro: #f8a5c2;   /* subtítulos, bordes, hover */
+  --color-alerta: #ffd6e0;        /* avisos de error */
+  --color-exito: #ffeef2;         /* avisos de éxito */
+}
