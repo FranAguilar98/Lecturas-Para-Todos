@@ -62,10 +62,24 @@ vite.config.js        Configuración de Vite y Vitest
 ## Comandos principales
 
 ```bash
-npm install          # Instalar dependencias
-npm run dev          # Iniciar servidor de desarrollo
-npm run build        # Compilar para producción
-npm test             # Ejecutar pruebas unitarias y de integración (Vitest)
-npm run test:coverage # Ejecutar pruebas con reporte de cobertura
-npm run test:e2e     # Ejecutar pruebas E2E (Cypress)
+npm install            # Instalar dependencias
+npm run dev            # Iniciar servidor de desarrollo
+npm run build          # Compilar para producción
+npm test               # Pruebas unitarias y de integración (Vitest)
+npm run test:coverage  # Pruebas con reporte de cobertura (umbral mínimo: 90%)
+npm run test:e2e       # Pruebas E2E (Cypress)
 ```
+
+> Para ejecutar las pruebas E2E, mantén `npm run dev` corriendo en otra terminal.
+
+## Despliegue
+
+El sitio se publica en GitHub Pages con:
+
+```bash
+npm run deploy
+```
+
+Sitio publicado: https://FranAguilar98.github.io/Lecturas-Para-Todos/
+
+> En el sitio publicado MSW no se activa (solo corre en desarrollo), por lo que las secciones que consumen la API mock pueden no mostrar datos.

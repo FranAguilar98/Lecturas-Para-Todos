@@ -28,4 +28,26 @@ describe('Biblioteca Lecturas para Todos - E2E', () => {
     cy.contains('Mateo Rojas').should('be.visible');
     cy.contains('Sofía Martínez').should('not.exist');
   });
+
+  it('Valida y envía el formulario de contacto', () => {
+    cy.visit('/');
+    cy.contains('a', 'Contacto').click();
+    cy.url().should('include', '/contacto');
+
+    // Validación: nombre muy corto
+    cy.get('#nombre').type('Ab');
+    cy.contains('button', 'Enviar mensaje').click();
+    cy.get('[role="alert"]').should('contain', 'al menos 3 caracteres');
+
+    // Envío correcto
+    cy.get('#nombre').clear().type('Ana Pérez');
+    cy.get('#correo').type('ana@lecturas.cl');
+    cy.get('#mensaje').type('Quisiera consultar por el horario de la biblioteca.');
+    cy.contains('button', 'Enviar mensaje').click();
+
+    cy.get('[role="alert"]').should('contain', 'Mensaje enviado con éxito');
+    cy.get('#nombre').should('have.value', '');
+    cy.get('#correo').should('have.value', '');
+    cy.get('#mensaje').should('have.value', '');
+  });
 });
