@@ -9,7 +9,7 @@ import NoEncontrado from './pages/NoEncontrado';
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="tw:min-h-screen tw:flex tw:flex-col tw:bg-rosa-suave">
         <Navegacion />
         <main className="tw:flex-1">
