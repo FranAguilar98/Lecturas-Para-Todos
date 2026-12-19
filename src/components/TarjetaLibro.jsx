@@ -15,7 +15,7 @@ function TarjetaLibro({ libro }) {
       <div className="tw:flex tw:items-center tw:gap-4">
         {img && (
           <img
-            src={img}
+            src={`${import.meta.env.BASE_URL}${img.replace(/^\//, '')}`}
             alt={titulo}
             className="tw:w-20 tw:h-28 tw:object-cover tw:rounded tw:shrink-0"
           />
